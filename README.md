@@ -1,6 +1,6 @@
 # Hi, I'm Khadeeja Bandukwala
 
-**B.S. Bioinformatics** (Genomic Sciences Track) | **Minor: Data Science,Biology,Chemistry** @ Virginia Commonwealth University — GPA: 3.8 | Dec 2026
+**B.S. Bioinformatics** (Genomic Sciences Track) | **Minor: Biology** @ Virginia Commonwealth University — GPA: 3.8 | Dec 2026
 
 Research Assistant @ VCU Health – Kidney-Cardiovascular Lab  
 BNFOthon 2024 – People's Choice Award (TrialMate AI Chatbot)
