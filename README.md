@@ -6,7 +6,7 @@
   <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://img.shields.io/badge/Feed_the_koi-khadeeja--bandukwala.vercel.app-f5b331?style=for-the-badge&labelColor=0f3b42" alt="Visit my koi pond portfolio"></a>
 </p>
 
-## about me
+## 🪷 About me
 
 I'm a bioinformatics student passionate about turning complex biological and clinical data into reproducible, meaningful insights. My work sits where **genomics, machine learning and data engineering** meet, from cleaning raw biomarker datasets to building NLP-powered clinical tools.
 
@@ -16,7 +16,7 @@ I care deeply about **reproducibility and documentation**, and I'm most energize
 
 <p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/koi-divider.svg?v=6" alt="" width="100%"></p>
 
-## projects
+## 🍃 Projects
 
 <p align="center">
   <a href="https://github.com/bandukwalak/glp1r-rnaseq-capstone"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-glp1r.svg?v=6" alt="GLP-1R and GIPR signaling: bulk RNA-seq of 60 mouse samples with limma differential expression" width="32%"></a>
@@ -28,21 +28,21 @@ I care deeply about **reproducibility and documentation**, and I'm most energize
   <a href="https://github.com/bandukwalak/hifz-tracker"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-hifz.svg?v=6" alt="Hifz Journey Tracker: offline habit tracker web app" width="32%"></a>
 </p>
 
-## skills
+## 🌸 Skills
 
 <p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/skills-lotus.svg?v=6" alt="Languages: Python, R, SQL, SAS. Data and ML: pandas, scikit-learn, statistical modeling, feature selection. Bioinformatics: limma, BLAST, Phamerator, PECAAN, HPRED. Workflows: Git, reproducible pipelines, missing data handling, outlier detection. Visualization: ggplot2, Quarto, clinical reporting." width="100%"></p>
 
-## education
+## 🪨 Education
 
 <p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/education-stones.svg?v=6" alt="B.S. Bioinformatics, Virginia Commonwealth University, Dec 2026, Genomic Sciences track, GPA 3.7, minors in Biology, Chemistry and Data Science. M.S. Bioinformatics at Georgetown University, starting January 2027." width="100%"></p>
 
-## contact 
+## 📬 Contact
 
 <p>
   <a href="https://khadeeja-bandukwala.vercel.app/assets/Khadeeja%20Bandukwala%20Bioinformatics%20Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-f5b331?style=for-the-badge&labelColor=0f3b42&logo=readthedocs&logoColor=f5b331" alt="Resume (PDF)"></a>
   <a href="mailto:khadeeja.bandukwala@gmail.com"><img src="https://img.shields.io/badge/Email-khadeeja.bandukwala%40gmail.com-0f3b42?style=for-the-badge&logo=gmail&logoColor=f5b331" alt="Email"></a>
   <a href="https://www.linkedin.com/in/khadeeja-bandukwala-44540b310"><img src="https://img.shields.io/badge/LinkedIn-Khadeeja_Bandukwala-0f3b42?style=for-the-badge&logo=linkedin&logoColor=f5b331" alt="LinkedIn"></a>
-  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Koi_pond-0f3b42?style=for-the-badge&logo=vercel&logoColor=f5b331" alt="Portfolio"></a>
+  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Khadeeja%27s_Koi_Pond-0f3b42?style=for-the-badge&logo=vercel&logoColor=f5b331" alt="Portfolio"></a>
 </p>
 
 *Open to research collaborations, internships and roles in bioinformatics, clinical data science and genomics.*
