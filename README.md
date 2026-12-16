@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://khadeeja-bandukwala.vercel.app/readme/pond-banner.svg?v=3" alt="Koi pond banner: Khadeeja Bandukwala, incoming Bioinformatics M.S. student at Georgetown University" width="100%"></a>
+  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://khadeeja-bandukwala.vercel.app/readme/pond-banner.svg?v=4" alt="Koi pond banner: Khadeeja Bandukwala, incoming Bioinformatics M.S. student at Georgetown University" width="100%"></a>
 </p>
 
 <p align="center">
@@ -14,29 +14,29 @@ I care deeply about **reproducibility and documentation**, and I'm most energize
 
 - 🏆 BNFOthon 2024 People's Choice Award (TrialMate AI chatbot)
 
-<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/koi-divider.svg?v=3" alt="" width="100%"></p>
+<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/koi-divider.svg?v=4" alt="" width="100%"></p>
 
 ## 🍃 Projects
 
 *Each lily pad is a project. Tap one to open it.*
 
 <p align="center">
-  <a href="https://github.com/bandukwalak/glp1r-rnaseq-capstone"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-glp1r.svg?v=3" alt="GLP-1R and GIPR signaling: bulk RNA-seq of 60 mouse samples with limma differential expression" width="32%"></a>
-  <img src="https://khadeeja-bandukwala.vercel.app/readme/pad-trialmate.svg?v=3" alt="TrialMate: NLP chatbot matching patients to ClinicalTrials.gov trials, BNFOthon 2024 People's Choice Award (private repo)" width="32%">
-  <a href="https://github.com/bandukwalak/stat421groupproject"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-insurance.svg?v=3" alt="Insurance charge prediction: linear regression vs. XGBoost" width="32%"></a>
+  <a href="https://github.com/bandukwalak/glp1r-rnaseq-capstone"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-glp1r.svg?v=4" alt="GLP-1R and GIPR signaling: bulk RNA-seq of 60 mouse samples with limma differential expression" width="32%"></a>
+  <img src="https://khadeeja-bandukwala.vercel.app/readme/pad-trialmate.svg?v=4" alt="TrialMate: NLP chatbot matching patients to ClinicalTrials.gov trials, BNFOthon 2024 People's Choice Award (private repo)" width="32%">
+  <a href="https://github.com/bandukwalak/stat421groupproject"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-insurance.svg?v=4" alt="Insurance charge prediction: linear regression vs. XGBoost" width="32%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/bandukwalak/masjid-3d-model"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-masjid.svg?v=3" alt="Masjid 3D model built from architectural floor plans" width="32%"></a>
-  <a href="https://github.com/bandukwalak/hifz-tracker"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-hifz.svg?v=3" alt="Hifz Journey Tracker: offline habit tracker web app" width="32%"></a>
+  <a href="https://github.com/bandukwalak/masjid-3d-model"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-masjid.svg?v=4" alt="Masjid 3D model built from architectural floor plans" width="32%"></a>
+  <a href="https://github.com/bandukwalak/hifz-tracker"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-hifz.svg?v=4" alt="Hifz Journey Tracker: offline habit tracker web app" width="32%"></a>
 </p>
 
 ## 🌸 Technical skills
 
-<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/skills-lotus.svg?v=3" alt="Languages: Python, R, SQL, SAS. Data and ML: pandas, scikit-learn, statistical modeling, feature selection. Bioinformatics: limma, BLAST, Phamerator, PECAAN, HPRED. Workflows: Git, reproducible pipelines, missing data handling, outlier detection. Visualization: ggplot2, Quarto, clinical reporting." width="100%"></p>
+<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/skills-lotus.svg?v=4" alt="Languages: Python, R, SQL, SAS. Data and ML: pandas, scikit-learn, statistical modeling, feature selection. Bioinformatics: limma, BLAST, Phamerator, PECAAN, HPRED. Workflows: Git, reproducible pipelines, missing data handling, outlier detection. Visualization: ggplot2, Quarto, clinical reporting." width="100%"></p>
 
 ## 🪨 Education
 
-<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/education-stones.svg?v=3" alt="B.S. Bioinformatics, Virginia Commonwealth University, Dec 2026, Genomic Sciences track, GPA 3.7, minors in Biology, Chemistry and Data Science. M.S. Bioinformatics at Georgetown University, starting January 2027." width="100%"></p>
+<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/education-stones.svg?v=4" alt="B.S. Bioinformatics, Virginia Commonwealth University, Dec 2026, Genomic Sciences track, GPA 3.7, minors in Biology, Chemistry and Data Science. M.S. Bioinformatics at Georgetown University, starting January 2027." width="100%"></p>
 
 ## 📬 Come sit by the pond
 
