@@ -1,59 +1,52 @@
-# Hi, I'm Khadeeja Bandukwala
+<p align="center">
+  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://khadeeja-bandukwala.vercel.app/readme/pond-banner.svg" alt="Koi pond banner: Khadeeja Bandukwala, Bioinformatics M.S. candidate at Georgetown University" width="100%"></a>
+</p>
 
-**M.S. Bioinformatics** candidate @ Georgetown University  
-**B.S. Bioinformatics** (Genomic Sciences Track) | **Minor: Biology** @ Virginia Commonwealth University — GPA: 3.7 | Dec 2026
+<p align="center">
+  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://img.shields.io/badge/Wade_into_the_pond-khadeeja--bandukwala.vercel.app-e9a3b5?style=for-the-badge&labelColor=0b241f" alt="Visit my koi pond portfolio"></a>
+</p>
 
-Research Assistant @ VCU Health – Kidney-Cardiovascular Lab  
-BNFOthon 2024 – People's Choice Award (TrialMate AI Chatbot)
+## 🪷 About me
 
+I'm a bioinformatics student passionate about turning complex biological and clinical data into reproducible, meaningful insights. My work sits where **genomics, machine learning and data engineering** meet, from cleaning raw biomarker datasets to building NLP-powered clinical tools.
 
-## About Me
+I care deeply about **reproducibility and documentation**, and I'm most energized by problems where data can directly improve patient outcomes.
 
-I'm a bioinformatics student passionate about turning complex biological and clinical data into reproducible, meaningful insights. My work sits at the intersection of **genomics, machine learning, and data engineering** — from cleaning raw biomarker datasets to building NLP-powered clinical tools.
+- 🔬 Research Assistant, VCU Health Kidney-Cardiovascular Lab
+- 🏆 BNFOthon 2024 People's Choice Award (TrialMate AI chatbot)
 
-I care deeply about **reproducibility and documentation**, and I'm most energized working on problems where data can directly improve patient outcomes.
+<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/koi-divider.svg" alt="" width="100%"></p>
 
+## 🍃 Projects
 
-## Technical Skills
+*Each lily pad is a project. Tap one to step onto it.*
 
-| Category | Tools |
-|---|---|
-| **Languages** | Python, R, SQL, SAS |
-| **Data & ML** | Pandas, scikit-learn, statistical modeling, feature selection |
-| **Bioinformatics** | BLAST, Phamerator, PECAAN, HPRED |
-| **Workflows** | Git, reproducible pipelines, missing data handling, outlier detection |
-| **Visualization** | ggplot2, exploratory & clinical reporting |
+<p align="center">
+  <a href="https://github.com/bandukwalak/glp1r-rnaseq-capstone"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-glp1r.svg" alt="GLP-1R and GIPR signaling: bulk RNA-seq of 60 mouse samples with limma differential expression" width="32%"></a>
+  <img src="https://khadeeja-bandukwala.vercel.app/readme/pad-trialmate.svg" alt="TrialMate: NLP chatbot matching patients to ClinicalTrials.gov trials, BNFOthon 2024 People's Choice Award (private repo)" width="32%">
+  <a href="https://github.com/bandukwalak/stat421groupproject"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-insurance.svg" alt="Insurance charge prediction: linear regression vs. XGBoost" width="32%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/bandukwalak/masjid-3d-model"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-masjid.svg" alt="Masjid 3D model built from architectural floor plans" width="32%"></a>
+  <a href="https://github.com/bandukwalak/hifz-tracker"><img src="https://khadeeja-bandukwala.vercel.app/readme/pad-hifz.svg" alt="Hifz Journey Tracker: offline habit tracker web app" width="32%"></a>
+</p>
 
+## 🌸 Technical skills
 
-## Featured Projects
+<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/skills-lotus.svg" alt="Languages: Python, R, SQL, SAS. Data and ML: pandas, scikit-learn, statistical modeling, feature selection. Bioinformatics: limma, BLAST, Phamerator, PECAAN, HPRED. Workflows: Git, reproducible pipelines, missing data handling, outlier detection. Visualization: ggplot2, Quarto, clinical reporting." width="100%"></p>
 
-### [GLP-1R & GIPR Signaling RNA-Seq Analysis](https://github.com/bandukwalak/glp1r-rnaseq-capstone)
-*BNFO 420 Capstone · [Project website](https://bandukwalak.github.io/glp1r-rnaseq-capstone/)*  
-Bulk RNA-seq analysis of 60 mouse liver and adipose samples (GEO GSE293291). Led sample metadata organization and limma differential expression across four genotype and treatment comparisons, testing whether GLP-1R signaling activates downstream cAMP/PKA genes.
+## 🪨 Education
 
-### TrialMate – AI Clinical Trial Matching Chatbot
-*BNFOthon 2024 · People's Choice Award*  
-NLP-based model that structures and filters ClinicalTrials.gov data using eligibility logic, biomarker variables, and demographic filters. Built Python pipelines to clean and standardize clinical trial metadata. *(Team repository is private.)*
+<p align="center"><img src="https://khadeeja-bandukwala.vercel.app/readme/education-stones.svg" alt="B.S. Bioinformatics, Virginia Commonwealth University, Dec 2026, Genomic Sciences track, Minor in Biology, GPA 3.8. M.S. Bioinformatics candidate, Georgetown University." width="100%"></p>
 
-### RNA-Seq Machine Learning Analysis
-*STAT 421 Coursework*  
-Supervised ML models in R applied to high-dimensional cardiometabolic RNA-seq data. Includes feature selection, gene expression matrix structuring, and reproducible omics workflows.
+## 📬 Come sit by the pond
 
-### [Insurance Charge Prediction: Linear Regression vs. XGBoost](https://github.com/bandukwalak/stat421groupproject)
-*STAT 421 Group Project*  
-Cleaned and encoded a 1,338-record insurance dataset and built a multiple linear regression model with cross-validation and diagnostics in Python, compared against a teammate's XGBoost model.
+<p>
+  <a href="mailto:khadeeja.bandukwala@gmail.com"><img src="https://img.shields.io/badge/Email-khadeeja.bandukwala%40gmail.com-0b241f?style=for-the-badge&logo=gmail&logoColor=e9a3b5" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/khadeeja-bandukwala-44540b310"><img src="https://img.shields.io/badge/LinkedIn-Khadeeja_Bandukwala-0b241f?style=for-the-badge&logo=linkedin&logoColor=e9a3b5" alt="LinkedIn"></a>
+  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Koi_pond-0b241f?style=for-the-badge&logo=vercel&logoColor=e9a3b5" alt="Portfolio"></a>
+</p>
 
-### Data Analysis & Modeling Projects
-*STAT 321 Coursework*  
-Linear and logistic regression models in R and SAS using biomedical datasets, with reproducible reports covering pharmacometrics and exposure–response analyses.
+*Open to research collaborations, internships and roles in bioinformatics, clinical data science and genomics.*
 
-### Side Projects
-- [Hifz Journey Tracker](https://github.com/bandukwalak/hifz-tracker): offline habit tracker web app for Quran memorization
-- [Masjid 3D Model](https://github.com/bandukwalak/masjid-3d-model): interactive 3D model built from architectural floor plans
-
-## 📬 Let's Connect
-
-- 📧 khadeeja.bandukwala@gmail.com  
-- 🔗 [LinkedIn](https://www.linkedin.com/in/khadeeja-bandukwala-44540b310)
-
-*Open to research collaborations, internships, and opportunities in bioinformatics, clinical data science, and genomics.*
+<sub>Pond built with Tailwind CSS and GSAP, hosted on Vercel. Source: [koi-pond-portfolio](https://github.com/bandukwalak/koi-pond-portfolio).</sub>
