@@ -1,7 +1,7 @@
 # Hi, I'm Khadeeja Bandukwala
 
 **M.S. Bioinformatics** candidate @ Georgetown University  
-**B.S. Bioinformatics** (Genomic Sciences Track) | **Minor: Biology** @ Virginia Commonwealth University — GPA: 3.8 | Dec 2026
+**B.S. Bioinformatics** (Genomic Sciences Track) | **Minor: Biology** @ Virginia Commonwealth University — GPA: 3.7 | Dec 2026
 
 Research Assistant @ VCU Health – Kidney-Cardiovascular Lab  
 BNFOthon 2024 – People's Choice Award (TrialMate AI Chatbot)
