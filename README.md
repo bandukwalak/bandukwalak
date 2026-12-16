@@ -42,7 +42,7 @@ I care deeply about **reproducibility and documentation**, and I'm most energize
   <a href="https://khadeeja-bandukwala.vercel.app/assets/Khadeeja%20Bandukwala%20Bioinformatics%20Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-f5b331?style=for-the-badge&labelColor=0f3b42&logo=readthedocs&logoColor=f5b331" alt="Resume (PDF)"></a>
   <a href="mailto:khadeeja.bandukwala@gmail.com"><img src="https://img.shields.io/badge/Email-khadeeja.bandukwala%40gmail.com-0f3b42?style=for-the-badge&logo=gmail&logoColor=f5b331" alt="Email"></a>
   <a href="https://www.linkedin.com/in/khadeeja-bandukwala-44540b310"><img src="https://img.shields.io/badge/LinkedIn-Khadeeja_Bandukwala-0f3b42?style=for-the-badge&logo=linkedin&logoColor=f5b331" alt="LinkedIn"></a>
-  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Khadeeja%27s_Koi_Pond-0f3b42?style=for-the-badge&logo=vercel&logoColor=f5b331" alt="Portfolio"></a>
+  <a href="https://khadeeja-bandukwala.vercel.app"><img src="https://img.shields.io/badge/Portfolio-khadeeja%27s_koi_pond-0f3b42?style=for-the-badge&logo=vercel&logoColor=f5b331" alt="Portfolio"></a>
 </p>
 
 *Open to research collaborations, internships and roles in bioinformatics, clinical data science and genomics.*
