@@ -8,7 +8,7 @@
 
 ## 🪷 About me
 
-I recently finished my B.S. in Bioinformatics at VCU, and this spring I'm starting my master's in Bioinformatics at Georgetown. What pulled me into this field is that you can learn something real about a disease just from looking at data. I've always been drawn to pharmacology, especially the question of why a drug can work really well for one person and do nothing for another, and what genomic data can tell us about that. Most of my work is in Python and R, usually RNA-seq analysis. I'm currently looking for internships and research opportunities in computational biology and drug discovery.
+I'm a bioinformatics student passionate about turning complex biological and clinical data into reproducible, meaningful insights. My work sits where **genomics, machine learning and data engineering** meet, from cleaning raw biomarker datasets to building NLP-powered clinical tools.
 
 I'm especially drawn to pharmacology, and I love working at the intersection of everything I enjoy: analyzing genomic data, running RNA-seq analyses, and stepping into the wet lab with the hands-on experience to understand where the data comes from. Away from the screen, you'll find me reading on my kindle, sketching, or whisking up my matcha lattes at home :)
 
